@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "github-analytics": {
+      "command": "/ABSOLUTE/PATH/TO/mcp-github-analytics/.venv/bin/python",
+      "args": ["/ABSOLUTE/PATH/TO/mcp-github-analytics/server.py"],
+      "env": {
+        "GITHUB_TOKEN": "ghp_your_token_here"
+      }
+    }
+  }
+}
