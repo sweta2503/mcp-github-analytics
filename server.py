@@ -50,7 +50,7 @@ _headers = {
 if GITHUB_TOKEN:
     _headers["Authorization"] = f"Bearer {GITHUB_TOKEN}"
 
-_client = httpx.AsyncClient(base_url=BASE_URL, headers=_headers, timeout=TIMEOUT)
+_client = httpx.AsyncClient(base_url=BASE_URL, headers=_headers, timeout=TIMEOUT, follow_redirects=True)
 
 # ── TTL cache ────────────────────────────────────────────────────────────────
 
